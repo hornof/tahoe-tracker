@@ -25,7 +25,7 @@ Kept as we go, for a retrospective at the end of the project. Each stage gets wh
 - The whole PRD phase could have taken 5–10 minutes, and Luke would have been happy.
 
 ### What didn't work (Luke)
-- **Doc dumps.** Claude made many docs and a lot of information, then said "go read them". If it's useful, keep it as reference; don't ask Luke to read it. That's AI slop and a waste of time.
+- **Doc dumps.** The research docs were fine to make and keep, as reference for Claude. The problem was asking Luke to read them all: he only needed two answers (can we embed the live cams? can we scrape the snow numbers?) and a couple of decisions. Hand Luke only what he needs to know and decide, in a few lines (apb #190).
 - **The hooks.** Hidden plugin checks, Claude explaining them, and Claude getting blocked. A total disaster.
 - **Forgetting basic rules in CLAUDE.md.** Another big time sink.
 
